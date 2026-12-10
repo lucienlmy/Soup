@@ -79,7 +79,8 @@ NAMESPACE_SOUP
 		// Pros:
 		// - Works on any platform with sockets
 		// Cons:
-		// - Might not work for Chinese users (https://github.com/net4people/bbs/issues/295#issuecomment-2700908050)
+		// - Won't work for Chinese users (https://github.com/net4people/bbs/issues/295#issuecomment-2700908050)
+		// - Won't work for Belgian users (https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 		return soup::make_shared<dnsSmartResolver>();
 #endif
 	}
